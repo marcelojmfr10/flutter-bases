@@ -1,17 +1,36 @@
 # hello_world_app
 
-A new Flutter project.
+Primer proyecto: contador.
 
-## Getting Started
+## Stack
 
-This project is a starting point for a Flutter application.
+- Flutter
+- Dart SDK ^3.13.5
 
-A few resources to get you started if this is your first Flutter project:
+## Arquitectura
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+- Estado local con `setState`.
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+### Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `lib/presentation/screens/counter/` | Pantallas de contador |
+
+## Puesta en marcha
+
+```bash
+flutter pub get
+flutter run
+```
+
+## Scripts
+
+| Comando | Uso |
+|---|---|
+| `flutter pub get` | Instalar dependencias |
+| `flutter run` | Ejecutar |
+| `flutter analyze` | Lint |
+| `dart format .` | Formato |
+| `flutter test` | Tests |
+| `flutter build apk` | Build Android |
